@@ -1,0 +1,6 @@
+{
+  "name": "MediSafe",
+  "description": "Worldwide digital medicine registry with AI-assisted packaging identification, personal safety screening, plain-language explanations, and local pharmacy stock visibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

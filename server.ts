@@ -1,0 +1,21 @@
+import express from "express";
+import next from "next";
+
+const dev = process.env.NODE_ENV !== "production";
+const hostname = "0.0.0.0";
+const port = Number(process.env.PORT) || 3000;
+
+const app = next({ dev, hostname, port });
+const handle = app.getRequestHandler();
+
+app.prepare().then(() => {
+  const server = express();
+
+  server.use((req, res) => {
+    return handle(req, res);
+  });
+
+  server.listen(port, hostname, () => {
+    console.log(`> MediSafe Next.js ready on http://${hostname}:${port}`);
+  });
+});
