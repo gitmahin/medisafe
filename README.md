@@ -57,12 +57,12 @@ flowchart TB
     GW --> Core["⚙️ Compute-Intensive Services<br/>(Go)"]
     GW --> Report["📊 Reporting & Analytics<br/>(Python)"]
  
-    Chat --> AI["🤖 Groq API<br/>GPT-OSS 120B"]
     Notify --> Email["✉️ Resend"]
  
     Chat --> DB[("🐘 PostgreSQL")]
     Core --> DB
     Report --> DB
+    Notify --> DB
 ```
  
 Infrastructure is planned around **Docker**, **Kubernetes**, and **AWS Elastic Kubernetes Service (EKS)**.
